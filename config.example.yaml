@@ -1,0 +1,36 @@
+# Configuración de stack-approvals.
+# `stackapprovals init` genera una copia en config.yaml; este fichero solo
+# documenta los valores por defecto.
+
+version: 1
+
+identity:
+  # Identidad que firma las decisiones tomadas desde la CLI.
+  approver: "tu-usuario"
+
+  # Identidades autorizadas a crear propuestas. Hoy es informativo; en F4 se
+  # aplicará como lista blanca.
+  agents:
+    - manual
+    - opencode
+
+storage:
+  # Siempre relativo a .stackapprovals/. Nunca rutas absolutas.
+  database: approvals.db
+
+proposals:
+  default_ttl: 30m
+  max_ttl: 24h
+  max_payload_bytes: 65536
+
+http:
+  # F2. La API solo escucha en loopback o en un socket local.
+  bind: 127.0.0.1:8788
+
+mcp:
+  # F3. stdio, igual que stackdocs.
+  transport: stdio
+
+audit:
+  # Recalcula la cadena de hashes al abrir la base.
+  verify_on_start: true

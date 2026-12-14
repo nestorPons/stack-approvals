@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"stackapprovals/internal/model"
-	"stackapprovals/internal/store"
+	"stackapprovals/pkg/model"
+	"stackapprovals/pkg/store"
 )
 
 func newStore(t *testing.T) *store.Store {

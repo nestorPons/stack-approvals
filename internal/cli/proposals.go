@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"stackapprovals/internal/model"
+	"stackapprovals/pkg/model"
 )
 
 func runPropose(args []string, stdout, stderr io.Writer) int {

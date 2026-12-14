@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"stackapprovals/internal/config"
-	"stackapprovals/internal/store"
+	"stackapprovals/pkg/store"
 )
 
 func runInit(args []string, stdout, stderr io.Writer) int {

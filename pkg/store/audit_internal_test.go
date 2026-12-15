@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"stackapprovals/pkg/model"
+	"github.com/nestorPons/stack-approvals/pkg/model"
 )
 
 // TestTamperingDetected comprueba que alterar directamente la base invalida la

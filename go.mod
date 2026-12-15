@@ -1,4 +1,4 @@
-module stackapprovals
+module github.com/nestorPons/stack-approvals
 
 go 1.27.1
 

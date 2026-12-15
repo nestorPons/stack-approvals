@@ -15,7 +15,7 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"stackapprovals/pkg/model"
+	"github.com/nestorPons/stack-approvals/pkg/model"
 )
 
 //go:embed schema/*.sql

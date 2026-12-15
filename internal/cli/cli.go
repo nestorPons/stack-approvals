@@ -5,7 +5,7 @@ import (
 	"io"
 )
 
-// Version se inyecta en compilación con -ldflags "-X stackapprovals/internal/cli.Version=…".
+// Version se inyecta en compilación con -ldflags "-X github.com/nestorPons/stack-approvals/internal/cli.Version=…".
 var Version = "0.1.0-dev"
 
 const usage = `stackapprovals — capa de aprobación humana para agentes

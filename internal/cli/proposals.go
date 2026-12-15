@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"stackapprovals/pkg/model"
+	"github.com/nestorPons/stack-approvals/pkg/model"
 )
 
 func runPropose(args []string, stdout, stderr io.Writer) int {

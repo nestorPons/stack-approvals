@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"stackapprovals/internal/config"
-	"stackapprovals/pkg/store"
+	"github.com/nestorPons/stack-approvals/internal/config"
+	"github.com/nestorPons/stack-approvals/pkg/store"
 )
 
 func runInit(args []string, stdout, stderr io.Writer) int {

@@ -10,8 +10,8 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"stackapprovals/internal/config"
-	"stackapprovals/pkg/store"
+	"github.com/nestorPons/stack-approvals/internal/config"
+	"github.com/nestorPons/stack-approvals/pkg/store"
 )
 
 // openStore resuelve el proyecto, carga la configuración y abre la base.

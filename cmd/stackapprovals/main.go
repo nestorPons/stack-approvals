@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"stackapprovals/internal/cli"
+	"github.com/nestorPons/stack-approvals/internal/cli"
 )
 
 func main() {

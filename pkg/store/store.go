@@ -162,6 +162,13 @@ func (s *Store) CreateProposal(p model.Proposal) error {
 	return tx.Commit()
 }
 
+// CountProposals cuenta propuestas en un estado.
+func (s *Store) CountProposals(status model.Status) (int, error) {
+	var n int
+	err := s.db.QueryRow(`SELECT COUNT(*) FROM proposals WHERE status = ?`, string(status)).Scan(&n)
+	return n, err
+}
+
 // GetProposal devuelve una propuesta por id.
 func (s *Store) GetProposal(id string) (model.Proposal, error) {
 	row := s.db.QueryRow(`SELECT id, created_at, expires_at, agent, run_id, action,
